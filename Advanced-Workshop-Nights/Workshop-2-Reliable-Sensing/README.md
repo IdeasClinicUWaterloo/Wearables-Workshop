@@ -15,7 +15,8 @@ By the end of this workshop you should be able to:
 - Sensor (pulse oximeter, accelometer, ultrasonic sensor)
 - Wires
 - Arduino Uno
-- Wearable (from previous workshop)
+- Wearable (from previous workshop or armband given)
+- Experiment Spreadsheet - [download here](https://github.com/IdeasClinicUWaterloo/Wearables-Workshop/raw/refs/heads/main/Advanced-Workshop-Nights/Workshop-2-Reliable-Sensing/Advanced%20Wearables%20Workshop%20Night%202%20Experiments.xlsx)
 
 ## Table of Contents 
 1. Overview
