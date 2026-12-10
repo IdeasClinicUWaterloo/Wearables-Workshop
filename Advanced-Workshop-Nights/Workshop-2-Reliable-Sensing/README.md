@@ -16,7 +16,7 @@ By the end of this workshop you should be able to:
 - Wires
 - Arduino Uno
 - Wearable (from previous workshop or armband given)
-- Experiment Spreadsheet - [download here](https://github.com/IdeasClinicUWaterloo/Wearables-Workshop/raw/refs/heads/main/Advanced-Workshop-Nights/Workshop-2-Reliable-Sensing/Advanced%20Wearables%20Workshop%20Night%202%20Experiments.xlsx)
+- Experiment Spreadsheet - [download here](https://github.com/IdeasClinicUWaterloo/Wearables-Workshop/raw/refs/heads/main/Advanced-Workshop-Nights/Workshop-2-Reliable-Sensing/Advanced%20Wearables%20Workshop%20Night%202%20Experiments.xlsx) (the 1.00 values in the Trial 1 columns have no significance - they are there for the Average column to not show an error - please rewrite them with your data)
 
 ## Table of Contents 
 1. Overview
