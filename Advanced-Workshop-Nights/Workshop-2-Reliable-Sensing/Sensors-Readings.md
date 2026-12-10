@@ -1,0 +1,7 @@
+# Sensor Readings 
+In this section, you will determine baseline values for different activities for the sensor. Essentially you will be determining the values that are common to appear when the user is doing that activity (eg. sitting, standing, walking). 
+
+## Factors/Questions to Consider 
+
+## Experiment 
+Go to the second sheet on the Experiment spreadsheet called "Sensor Readings" and fill in that table. Put different activities in the Activity column which you can pull values from the serial monitor to fill in the trial columns. Some example activities include sitting, standing, walking, etc.. 
