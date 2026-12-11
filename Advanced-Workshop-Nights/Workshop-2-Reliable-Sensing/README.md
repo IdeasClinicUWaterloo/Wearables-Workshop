@@ -19,8 +19,9 @@ By the end of this workshop you should be able to:
 - Experiment Spreadsheet - [download here](https://github.com/IdeasClinicUWaterloo/Wearables-Workshop/raw/refs/heads/main/Advanced-Workshop-Nights/Workshop-2-Reliable-Sensing/Advanced%20Wearables%20Workshop%20Night%202%20Experiments.xlsx) (the 1.00 values in the Trial 1 columns have no significance - they are there for the Average column to not show an error - please rewrite them with your data)
 
 ## Table of Contents 
-1. Overview
-2. Sensor Code
-3. Sensor Mounting
-4. Sensor Readings
-5. Universal Implementation 
+1. [Overview](README.md)
+2. [Sensor Code] (add section)
+3. [Sensor Mounting](Sensor-Mounting.md)
+4. [Sensor Readings](Sensor-Readings.md)
+5. [Universal Implementation](Universal-Implementation.md)
+6. [Verification and Reliability](Verification-and-Reliability.md)
