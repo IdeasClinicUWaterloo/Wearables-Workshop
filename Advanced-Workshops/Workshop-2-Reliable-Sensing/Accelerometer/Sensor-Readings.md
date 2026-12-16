@@ -8,7 +8,7 @@ A baseline is a reference of measurement(s) taken under known conditions. These 
 - Are the changes expected or unexpected?
 - What values will you use to be your baseline? Average? Most common value? 
 - How might these activity-dependent changes affect the wearable’s intended use?
-- For an accelerometer, consider how the readings differ between activities (eg. movement vs stationary)
+- Consider how the readings differ between activities (eg. movement vs stationary)
 
 ## Experiment
 Go to the second sheet on the Experiment spreadsheet called "Sensor Readings" and fill in that table. Put different activities in the Activity column which you can pull values from the serial monitor to fill in the trial columns. Some example activities include sitting, standing, walking, etc..
