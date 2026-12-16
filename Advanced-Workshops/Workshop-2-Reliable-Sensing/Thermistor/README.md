@@ -1,16 +1,18 @@
-# Accelerometer 
-What it is 
+# Thermistor 
+A 10kΩ 1% NTC thermistor is a temperature-sensitive resistor whose resistance drops as heat increases. It can be used in wearables to sense skin temperature and is small, inexpensive, and sensitive to small temperature changes. 
 
 ## Code and Wiring Diagram 
-You can access the base code [here]() and below is the wiring diagram: 
+Download the base code from [here]() and wire the thermistor to the Arduino following the diagram below. 
 ![Thermistor Wiring Diagram]()
 
-You can download the Experiment Spreadsheet [here]() (the 1.00 values in the Trial 1 columns have no significance - they are there for the Average column to not show an error - please rewrite them with your data). 
+You can download the Experiment Spreadsheet [here](https://github.com/IdeasClinicUWaterloo/Wearables-Workshop/raw/refs/heads/main/Advanced-Workshop-Nights/Workshop-2-Reliable-Sensing/Advanced%20Wearables%20Workshop%20Night%202%20Experiments.xlsx). You can open the Serial Monitor (`Ctrl + Shift + M`) to read the values and input them in the corresponding table. 
+
+When initially looking at readings, give the thermistor a few moments to get a consistent reading. 
 
 ## Table of Contents 
-0. [General Workshop Overview]()
-1. [Sensor Overview]()
-2. [Sensor Mounting]()
-3. [Sensor Readings]()
-4. [Universal Implementation]()
-5. [Verification and Reliability]()
+0. [General Workshop Overview](../README.md)
+1. [Sensor Overview](README.md)
+2. [Sensor Mounting](Sensor-Mounting.md)
+3. [Sensor Readings](Sensor-Readings.md)
+4. [Universal Implementation](Universal-Implementation.md)
+5. [Verification and Reliability](Verification-and-Reliability.md)
