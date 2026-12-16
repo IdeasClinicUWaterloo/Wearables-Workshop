@@ -1,12 +1,12 @@
 # Sensor Mounting 
-In this section, you will determine where to place your sensor and is the first step in ensuring your placement is reliable. You can use the wearable you made the first night of the workshop or place an accelerometer on a provided armband or to your shirt.
+In this section, you will determine where to place your sensor and is the first step in ensuring your placement is reliable. You can use the wearable you made the first night of the workshop. 
 
 ## Factors/Questions to Consider
-- How does the type of your sensor affect your placement? (add something specific here)
+- How does the type of your sensor affect your placement? For the pulse oximeter consider finger positioning on the sensor. Does the sensor maintain consistent contact with the finger? 
 - Where can you place your sensor to get your desired reading? What is your desired reading? 
 - Does snug vs loose fitting affect your sensor readings?
 - Wiring considerations (wire give, durability, minimal interference with user movement)
-- Is the user comfortable given the sensor position? 
+- Is the user comfortable given the sensor position? Can the user move comfortably without disturbing the sensor? 
 - Which placement produces the most consistent readings based on the collected data?
 - Can you take the wearable off and put it on and the sensor stays in the same place and continues to give consistent readings? 
 
