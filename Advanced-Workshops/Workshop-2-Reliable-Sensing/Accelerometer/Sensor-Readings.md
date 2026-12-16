@@ -1,11 +1,14 @@
 # Sensor Readings 
 In this section, you will determine baseline values for different activities for the sensor. Essentially you will be determining the values that are common to appear when the user is doing that activity (e.g. sitting, standing, walking).
 
+A baseline is a general reference point which indicates a certain state (eg. what acceleration indicates walking vs sitting). 
+
 ## Factors/questions to Consider
 - Which activity produces the most stable readings? Which activity produces the readings with the most variance? 
 - Are the changes expected or unexpected?
 - What values will you use to be your baseline? Average? Most common value? 
-- How might these activity-dependent changes affect the wearable’s intended use? 
+- How might these activity-dependent changes affect the wearable’s intended use?
+- For an accelerometer, you will see the biggest difference between activities due to movement
 
 ## Experiment
 Go to the second sheet on the Experiment spreadsheet called "Sensor Readings" and fill in that table. Put different activities in the Activity column which you can pull values from the serial monitor to fill in the trial columns. Some example activities include sitting, standing, walking, etc..
