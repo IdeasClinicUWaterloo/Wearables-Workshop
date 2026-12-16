@@ -12,16 +12,14 @@ By the end of this workshop you should be able to:
 - Having sensor readings be accurate with different users and scenarios 
 
 ## Materials 
-- Sensor (pulse oximeter, accelometer, ultrasonic sensor)
+- Sensor (thermistor, accelerometer, pulse oximeter)
 - Wires
 - Arduino Uno
 - Wearable (from previous workshop or armband given)
-- Experiment Spreadsheet - [download here](https://github.com/IdeasClinicUWaterloo/Wearables-Workshop/raw/refs/heads/main/Advanced-Workshop-Nights/Workshop-2-Reliable-Sensing/Advanced%20Wearables%20Workshop%20Night%202%20Experiments.xlsx) (the 1.00 values in the Trial 1 columns have no significance - they are there for the Average column to not show an error - please rewrite them with your data)
+- Experiment Spreadsheet (can be downloaded from sensor page)
 
 ## Table of Contents 
-1. [Overview](README.md)
-2. [Sensor Code] (add section)
-3. [Sensor Mounting](Sensor-Mounting.md)
-4. [Sensor Readings](Sensor-Readings.md)
-5. [Universal Implementation](Universal-Implementation.md)
-6. [Verification and Reliability](Verification-and-Reliability.md)
+0. [Overview](README.md)
+1. [Thermistor](Thermistor/README.md) - recommended for beginner participants 
+2. [Accelerometer](Accelerometer/README.md) - recommended for beginner/intermediate participants 
+3. [Pulse Oximeter](Pulse-Oximeter/README.md) - recommended for advanced participants 
