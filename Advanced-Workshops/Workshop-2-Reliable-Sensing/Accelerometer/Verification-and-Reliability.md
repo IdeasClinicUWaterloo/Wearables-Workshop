@@ -7,7 +7,7 @@ In this section, you will ensure that the sensor reliably gives data and determi
 - What are some causes for the changes/failures?
 - Does the reading fail in a predictable way when the sensor changes/fails? 
 - How might you improve the design in the future to make failures easier to identify?
-- For an accelerometer consider shifted orientation, loose mounting, or the disconnected sensor
+- Consider shifted orientation, loose mounting, or the disconnected sensor
 - Disconnect power from the Arduino before changing any electrical connections 
 
 ## Experiment
