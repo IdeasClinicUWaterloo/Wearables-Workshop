@@ -20,3 +20,5 @@ In this section, you will determine where to place your sensor, an important fir
 Be sure to have downloaded the Experiment Spreadsheet (also linked in README.md). For this section, use the first sheet of the spreadsheet titled "Sensor Mounting" and fill in the chart using the readings from your sensor. You can use the placement column to list different areas where the sensor was placed (eg. on the front side of the wearable, on the inside of your upper arm, etc.). You can use the serial monitor to collect the data for the different trials and the Average and Range will automatically be calculated. 
 
 Choose an axis to follow that matches with your desired function (eg. to track inactivity) and wearable (eg. follows the movement of a knee for a knee wearable). Record that axis in the trials. 
+
+[← Back to Accelerometer Overview](README.md) | [↑ Top: Sensor Mounting](2-Sensor-Mounting.md) | [Next: Sensor Readings →](3-Sensor-Readings.md)
