@@ -10,8 +10,10 @@ You can download the Experiment Spreadsheet [here](https://github.com/IdeasClini
 
 ## Table of Contents 
 0. [General Workshop Overview](../README.md)
-1. [Sensor Overview](README.md)
-2. [Sensor Mounting](Sensor-Mounting.md)
-3. [Sensor Readings](Sensor-Readings.md)
-4. [Universal Implementation](Universal-Implementation.md)
-5. [Verification and Reliability](Verification-and-Reliability.md)
+1. [Sensor Overview](1-README.md)
+2. [Sensor Mounting](2-Sensor-Mounting.md)
+3. [Sensor Readings](3-Sensor-Readings.md)
+4. [Universal Implementation](4-Universal-Implementation.md)
+5. [Verification and Reliability](5-Verification-and-Reliability.md)
+
+[← Back to General Overview](../README.md) | [↑ Top: Accelerometer Overview](README.md) | [Next: Sensor Mounting →](2-Sensor-Mounting.md)
