@@ -28,7 +28,24 @@ The accelerometer uses the knee table. The pulse oximeter and the thermistor eac
 - Library Manager: install **Adafruit SSD1306** and **Adafruit GFX Library** (for the OLED display)
 
 <!-- PLACEHOLDER: link to a page that shows how to install the libraries. 2B does not cover this yet. -->
-<!-- PLACEHOLDER: link to the 2C code folder once the student starter code is added. -->
+
+# Download the code
+
+All of the workshop code comes in one download.
+
+1. **[Click here to download the workshop files](https://github.com/IdeasClinicUWaterloo/Wearables-Workshop/archive/refs/heads/main.zip)** (a `.zip` file).
+
+2. Unzip it:
+
+    - **Windows:** right-click the downloaded file, select **Extract All...**, then **Extract**.
+
+    - **macOS:** double-click the downloaded file.
+
+3. In the unzipped `Wearables-Workshop-main` folder, open `Advanced-Workshops/Workshop-3-Actionable-Feedback-and-Adaptation/code`.
+
+4. Open the folder for your sketch and double-click the `.ino` file inside. See the [code folder](code/) for which sketch goes with which tutorial.
+
+> **Important:** always open the code from the **unzipped** folder. The Arduino IDE cannot correctly open sketches that are still inside a `.zip` file.
 
 # Wiring: Accelerometer (Knee)
 
