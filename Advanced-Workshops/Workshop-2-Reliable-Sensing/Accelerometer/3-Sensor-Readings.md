@@ -14,3 +14,5 @@ A baseline is a reference of measurement(s) taken under known conditions. These 
 Go to the second sheet on the Experiment spreadsheet called "Sensor Readings" and fill in that table. Put different activities in the Activity column which you can pull values from the serial monitor to fill in the trial columns. Some example activities include sitting, standing, walking, etc..
 
 Do your best to keep sensor placement and orientation consistent between activities to get the best understanding of how the activities affect the readings. 
+
+[← Back to Sensor Mounting](2-Sensor-Mounting.md) | [↑ Top: Sensor Readings](3-Sensor-Readings.md) | [Next: Universal Implementation →](4-Universal-Implementation.md)
