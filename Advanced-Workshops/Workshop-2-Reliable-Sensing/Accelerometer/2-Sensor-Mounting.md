@@ -21,4 +21,4 @@ Be sure to have downloaded the Experiment Spreadsheet (also linked in README.md)
 
 Choose an axis to follow that matches with your desired function (eg. to track inactivity) and wearable (eg. follows the movement of a knee for a knee wearable). Record that axis in the trials. 
 
-[← Back to Accelerometer Overview](README.md) | [↑ Top: Sensor Mounting](2-Sensor-Mounting.md) | [Next: Sensor Readings →](3-Sensor-Readings.md)
+[← Back to Accelerometer Overview](1-README.md) | [↑ Top: Sensor Mounting](2-Sensor-Mounting.md) | [Next: Sensor Readings →](3-Sensor-Readings.md)
