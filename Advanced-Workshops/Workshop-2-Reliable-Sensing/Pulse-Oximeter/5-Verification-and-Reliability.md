@@ -14,4 +14,4 @@ Go to the fourth page of the Experiment spreadsheet and fill in that table. With
 
 Compare the readings under each condition to the baseline measurements collected earlier. Consider whether the changes indicate a potential problem with the wearable.
 
-[← Back to Universal Implementation](4-Universal-Implementation.md) | [↑ Top: Verification and Reliability](5-Verification-and-Reliability.md) | [Back to: Accelerometer Overview →](1-README.md)
+[← Back to Universal Implementation](4-Universal-Implementation.md) | [↑ Top: Verification and Reliability](5-Verification-and-Reliability.md) | [Back to: Pulse Oximeter Overview →](1-README.md)
