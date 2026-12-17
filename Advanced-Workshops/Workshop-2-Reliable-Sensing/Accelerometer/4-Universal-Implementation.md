@@ -16,3 +16,5 @@ Wearables should be tested with different users because differences in body dime
 Go to the third sheet in the Experiment spreadsheet called "Universal Implementation" and fill in that table. For each user use the same activities (same as the ones you used in Sensor Readings) and record the values for the trial. See if your placement is reliable enough to get consistent readings across different users.
 
 As you conduct the experiment, consider whether any adjustments to the wearable could improve its fit, comfort, or measurement reliability. If you identify an issue, make an adjustment and repeat the relevant measurements to evaluate whether it improved the design.
+
+[← Back to Sensor Readings](3-Sensor-Readings.md) | [↑ Top: Universal Implementation](4-Universal-Implementation.md) | [Next: Verification and Reliability →](5-Verification-and-Reliability.md)
