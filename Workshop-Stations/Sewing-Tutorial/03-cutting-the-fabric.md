@@ -17,7 +17,7 @@ The batting is already cut for you however if you were to do it yourself you wou
 
 You should now have 2 pieces of fabric (patterned and purple) and a piece of fusible fleece.
 
-![All material cut out](redesign-images/material-cut-out.png)
+![All material cut out](redesign-images/04-material-cut-out.png)
 
 After cutting, press your cotton fabric using an iron set to high heat with steam. Pressing removes wrinkles and helps ensure your pattern pieces are cut accurately. The fusible fleece does not need to be pre-pressed — it will be ironed on in the fusing step below.
 
