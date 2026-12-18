@@ -13,7 +13,8 @@ Turn the entire pouch right-side out by pulling it through the opening.
 <table>
 <tr>
 <td><img src="redesign-images/13-pinned-pouch.png" alt="Pinned pouch before sewing" width="400"></td>
-<td><img src="redesign-images/14-sewed-pouch.png" alt="The assembled pouch turned right-side out, showing the quilted purple exterior" width="400"></td>
+<td><img src="redesign-images/14-sewed-pouch.png" alt="The pouch sewed together" width="400"></td>
+<td><img src="redesign-images/15-turned-pouch.png" alt="The assembled pouch turned right-side out, showing the quilted purple exterior" width="400"></td>
 </tr>
 </table>
 
