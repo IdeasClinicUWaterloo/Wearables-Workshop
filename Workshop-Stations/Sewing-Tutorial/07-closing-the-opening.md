@@ -10,8 +10,6 @@ Then start your blanket stitch by putting the needle through one piece of the fa
 
 Once you have closed the opening, end your blanket stitch by following this [ending a blanket stitch video](https://www.youtube.com/shorts/tblAZUG21kk). 
 
-![Before-and-after comparison of a quilted fabric edge: raw zigzag-cut edge on the left, folded and hemmed edge on the right](images/15-closing-bottom-edge.png)
-
 ---
 
 [← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](06-trimming-and-turning.md) | [Next: Adding Quilting Lines →](08-adding-quilting-lines.md)
