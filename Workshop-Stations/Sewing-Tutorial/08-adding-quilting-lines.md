@@ -1,4 +1,4 @@
-[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](07-closing-the-opening.md) | [Next: Closing the Opening →](09-folding-and-sewing-the-piece-together.md)
+[← Back to Table of Contents](README.md) | [← Previous: Closing the Opening](07-closing-the-opening.md) | [Next: Folding and Sewing the Piece Together →](09-folding-and-sewing-the-piece-together.md)
 
 # 8. Adding Quilting Lines
 
@@ -16,4 +16,4 @@ If incorporating electronics into your design, these quilted channels can help o
 
 ---
 
-[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](07-closing-the-opening.md) | [Next: Closing the Opening →](09-folding-and-sewing-the-piece-together.md)
+[← Back to Table of Contents](README.md) | [← Previous: Closing the Opening](07-closing-the-opening.md) | [Next: Folding and Sewing the Piece Together →](09-folding-and-sewing-the-piece-together.md)
