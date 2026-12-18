@@ -27,7 +27,7 @@ Test the closure by fastening the button through the buttonhole. The button shou
 This is how the loop version of the pouch looks like: 
 
 ![Finished loop pouch version open](redesign-images/16-finished-open-pouch.png)
-![Finished loop pouch version closed](redesign-images/16-finished-closed-pouch.png)
+![Finished loop pouch version closed](redesign-images/17-finished-closed-pouch.png)
 
 Congratulations! You have now finished your first sewing project 🙂
 
