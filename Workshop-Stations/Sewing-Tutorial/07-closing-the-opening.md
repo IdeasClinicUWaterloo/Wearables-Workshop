@@ -1,4 +1,4 @@
-[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](06-trimming-and-turning.md) | [Next: Adding Quilting Lines →](08-adding-qulting-lines.md)
+[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](06-trimming-and-turning.md) | [Next: Adding Quilting Lines →](08-adding-quilting-lines.md)
 
 # 7. Closing the Opening
 
@@ -14,4 +14,4 @@ Once you have closed the opening, end your blanket stitch by following this [end
 
 ---
 
-[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](06-trimming-and-turning.md) | [Next: Adding Quilting Lines →](08-adding-qulting-lines.md)
+[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](06-trimming-and-turning.md) | [Next: Adding Quilting Lines →](08-adding-quilting-lines.md)
