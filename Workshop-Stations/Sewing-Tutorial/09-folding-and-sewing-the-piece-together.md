@@ -12,8 +12,8 @@ Turn the entire pouch right-side out by pulling it through the opening.
 
 <table>
 <tr>
-<td><img src="images/16-sewing-pieces-together.png" alt="Close-up of a sewing machine stitching along the edge of quilted owl-print and purple fabric pieces pinned together" width="400"></td>
-<td><img src="images/17-pouch-right-side-out.png" alt="The assembled pouch turned right-side out, showing the quilted purple exterior and owl-print flap" width="400"></td>
+<td><img src="redesign-images/13-pinned-pouch.png" alt="Pinned pouch before sewing" width="400"></td>
+<td><img src="redesign-images/14-sewed-pouch.png" alt="The assembled pouch turned right-side out, showing the quilted purple exterior" width="400"></td>
 </tr>
 </table>
 
