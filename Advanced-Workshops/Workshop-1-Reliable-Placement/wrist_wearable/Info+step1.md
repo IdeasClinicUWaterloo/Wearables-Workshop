@@ -19,8 +19,7 @@ Materials Needed:
  
 
  ## Step 1- Measure 
-
-![Measurements for wrist](images/screenshot2.png)
+ ![Measurements](images/screenshot2.png)
 
 
 
