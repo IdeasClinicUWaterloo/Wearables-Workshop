@@ -13,11 +13,11 @@ To cut the fabric pieces, pin to a piece of fabric (patterned or purple) and cut
 
 The batting is already cut for you however if you were to do it yourself you would use the batting template and pin and cut as previously shown. 
 
-![Batting piece with template pinned to it](redesign-images/02-batting-cutting.png)
+![Batting piece with template pinned to it](redesign-images/01-batting-cutting.png)
 
 You should now have 2 pieces of fabric (patterned and purple) and a piece of fusible fleece.
 
-![Curved paper template pinned onto white fusible fleece, ready to be cut](images/08-pinning-template-batting.png)
+![All material cut out](redesign-images/material-cut-out.png)
 
 After cutting, press your cotton fabric using an iron set to high heat with steam. Pressing removes wrinkles and helps ensure your pattern pieces are cut accurately. The fusible fleece does not need to be pre-pressed — it will be ironed on in the fusing step below.
 
