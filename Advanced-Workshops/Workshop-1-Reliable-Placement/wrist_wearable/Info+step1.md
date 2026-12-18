@@ -19,7 +19,8 @@ Materials Needed:
  
 
  ## Step 1- Measure 
-!(Measurements)[images/screenshot2.png]
+![Measurements](images/screenshot2.png)
+
 
 
 
