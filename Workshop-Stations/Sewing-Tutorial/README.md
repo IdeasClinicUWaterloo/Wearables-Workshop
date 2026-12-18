@@ -29,8 +29,8 @@ By the end of this tutorial you will be able to:
 4. [Threading the Machine](04-threading-the-machine.md) — Getting your sewing machine ready to sew
 5. [Pinning and Sewing the Fabric and Batting](05-pinning-and-sewing-the-fabric-and-batting.md) — Pinning, sewing, and backstitching the piece
 6. [Trimming and Turning](06-trimming-and-turning.md) — Trimming seam allowances and turning pieces right-side out
-7. [Closing the Opening](08-closing-the-opening.md) — Hemming the opening used to turn the pouch
-8. [Adding Quilting Lines](07-adding-quilting-lines.md) — Decorative and functional stitching for wire routing
+7. [Closing the Opening](07-closing-the-opening.md) — Hemming the opening used to turn the pouch
+8. [Adding Quilting Lines](08-adding-quilting-lines.md) — Decorative and functional stitching for wire routing
 10. [Folding and Sewing Piece Together](09-folding-and-sewing-piece-together.md) — Creating pouch and flap shape
 11. [Buttonhole and Button](10-buttonhole-and-button.md) — Creating, reinforcing, and closing the buttonhole
 
