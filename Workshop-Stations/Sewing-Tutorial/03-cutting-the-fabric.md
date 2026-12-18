@@ -31,7 +31,7 @@ Unlike sew-in batting, fusible fleece is ironed onto the fabric rather than stit
 4. Using an iron on a medium/wool setting, press for 10–15 seconds per section. Lift and place the iron rather than sliding it — sliding can shift the fleece out of position before it bonds.
 5. Move to the next section, overlapping slightly, until the whole piece is fused. Let it cool before handling.
 
-![Ironed batting and fabric](redesign-images/05-ironed-batting-and-fabric.md)
+![Ironed batting and fabric](redesign-images/05-ironed-batting-and-fabric.png)
 
 ---
 
