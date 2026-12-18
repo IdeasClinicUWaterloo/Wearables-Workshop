@@ -12,7 +12,7 @@ Now you are ready to use the sewing machine! Ensure your machine is set to strai
 
 Remember to backstitch at the beginning and end of each seam. Backstitching locks the stitches in place and prevents them from coming undone. You can backstitch by following the steps below. If you have included paracord, make sure to backstitch over it to ensure that it is secured. 
 
-![Diagram of a curved seam showing where to start sewing, where to stop and pivot 90 degrees, and where to finish](redesign-images/stitching-template.png)
+![Diagram of a curved seam showing where to start sewing, where to stop and pivot 90 degrees, and where to finish](templates/stitching-template.png)
 
 **Important:** Leave about a 2" gap on one of the straight sides open. This opening will be used later to turn the pouch right-side out. Sew slowly around the curved flap, removing pins as you approach them. Do not sew over pins, as this can damage the needle or sewing machine. Feel free to stop the machine at any time and pivot the fabric. 
 
