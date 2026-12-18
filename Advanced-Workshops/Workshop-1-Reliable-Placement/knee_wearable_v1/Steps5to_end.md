@@ -26,20 +26,39 @@
 1. Place the completed joint pieces on the wearable, with one joint on each side of the knee.
 2. Attach the upper part of each joint to the top band of the wearable.
 3. Attach the lower part of each joint to the bottom band.
-
-[PLACEHOLDER]
-
- 
 5. Keep the rotating foam circles at the knee joint.
 6. Check that both sides move together as the knee bends.
+
+
 
 ### Step 7: Checking and readjusting 
 
 
 ### Step 8: Attaching velcro or another closing mechanism 
-
 ![Velcro Attachment](../images/screenshot23.png)
 
+### Step 9: Additional Support with elastic band
+
+Sew the ends by bending them and cutting the fray ends. 
+![Elastic ends](../images/screenshot35.png)
+
+Attach snaps
+![Attaching snaps](../images/screenshot32.png)
+
+![SNaps](../images/screenshot34.png)
 
 
-[AND DONE]
+To make it easier to glue the elastic on, we will sew foam on. Sew small squares where you have measured to be suitable either above or below the knee as a placement via putting it on your knee and finding the ideal area.
+![Sew foam to be able to attach to popsicle stick](../images/screenshot36.png)
+
+More information on how to attach the snaps:
+![More information on how the snaps are](../images/screenshot37.png)
+
+And glue onto the wearable. 
+
+### AND DONE!
+
+![Final Piece](../images/screenshot29.png)
+
+![Final Piece](../images/screenshot30.png)
+
