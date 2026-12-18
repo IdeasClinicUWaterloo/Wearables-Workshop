@@ -25,7 +25,7 @@ If you are designing for the general population; look at what the size range, ho
 
 #### Decision tree for wearable mechanism: 
 
-![Decision Tree](images/screenshot1)
+![Decision Tree](images/screenshot1.png)
 
 
 Mechanisms
