@@ -8,15 +8,15 @@ If available, use pinking shears to trim the curved edges. Unlike regular scisso
 
 You can also cut off the corners of the piece at a 45 degree angle being careful to not get too close to the stiches. 
 
-![Two sewn and trimmed batting pieces with zigzag-cut edges sitting under a sewing machine](images/11-trimmed-seam-allowance.png)
+![Two sewn and trimmed batting pieces with trimmed edges](redesign-images/09-trimmed-material.png)
 
 Turn both the outer fabric and lining right-side out through the opening left along the bottom edge, ensuring that the batting is inside and the right sides of the fabric are on the outside. You can use a blunt tool, such as the end of a pencil or chopstick, to gently push out the rounded flap.
 
-![A hand turning a partially-finished owl-print pouch right-side out, pushing the fabric through the opening](images/12-turning-right-side-out.png)
+![A partially-finished pouch right-side out, pushing the fabric through the opening](redesign-images/10-turning-material-inside-out.png)
 
 Press both pieces flat with an iron before continuing.
 
-![Two flat, pressed fabric pieces — a plain purple rounded piece and an owl-print rectangular piece — laid side by side](images/13-pressed-pieces.png)
+![Fully turned pouch](images/11-turned-material.png)
 
 ---
 
