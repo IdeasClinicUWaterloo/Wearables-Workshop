@@ -1,6 +1,6 @@
-[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](06-trimming-and-turning.md) | [Next: Closing the Opening →](08-closing-the-opening.md)
+[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](07-closing-the-opening.md) | [Next: Closing the Opening →](09-folding-and-sewing-the-piece-together.md)
 
-# 7. Adding Quilting Lines
+# 8. Adding Quilting Lines
 
 Once the two sides have been pressed and turned right-side out, you can add quilting lines to improve the appearance of the pouch and create channels that can be used to route wires in future wearable electronics projects.
 
@@ -16,4 +16,4 @@ If incorporating electronics into your design, these quilted channels can help o
 
 ---
 
-[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](06-trimming-and-turning.md) | [Next: Closing the Opening →](08-closing-the-opening.md)
+[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](07-closing-the-opening.md) | [Next: Closing the Opening →](09-folding-and-sewing-the-piece-together.md)
