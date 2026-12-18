@@ -1,6 +1,6 @@
-[← Back to Table of Contents](README.md) | [← Previous: Adding Quilting Lines](07-adding-quilting-lines.md) | [Next: Folding and Sewing the Piece Together →](09-folding-and-sewing-the-piece-together.md)
+[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](07-trimming-and-turning.md) | [Next: Adding Quilting Lines →](08-adding-qulting-lines.md)
 
-# 8. Closing the Opening
+# 7. Closing the Opening
 
 The opening will be closed by hand sewing a blanket stitch. You can ask a workshop staff to guide you through the procedure and/or follow the linked videos below. 
 
@@ -14,4 +14,4 @@ Once you have closed the opening, end your blanket stitch by following this [end
 
 ---
 
-[← Back to Table of Contents](README.md) | [← Previous: Adding Quilting Lines](07-adding-quilting-lines.md) | [Next: Folding and Sewing the Piece Together →](09-folding-and-sewing-the-piece-together.md)
+[← Back to Table of Contents](README.md) | [← Previous: Trimming and Turning](07-trimming-and-turning.md) | [Next: Adding Quilting Lines →](08-adding-qulting-lines.md)
