@@ -4,7 +4,7 @@
 
 With the right sides of the fabric facing each other, align the batting and purple piece with the patterned piece. Secure the edges using sewing pins or clips, placing them perpendicular to the edge of the fabric.
 
-![Two pieces of owl-print and white batting fabric pinned together, one rectangular and one with a rounded top](images/09-pinning-front-pieces.png)
+![Two pieces of purple and patterned fabric pinned together](redesign-images/06-pinned-batting-and-fabric.png)
 
 Before you start sewing, decide if you would like a loop around your button instead of a button hole to close the fabric. If your answer is yes, take a paracord loop from the station and insert it backwards in your pinned fabric as shown below (this positioning insures that the loop will be right side out when flipped). 
 
