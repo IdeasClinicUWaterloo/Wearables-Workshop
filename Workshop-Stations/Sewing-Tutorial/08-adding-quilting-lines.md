@@ -8,7 +8,7 @@ Using a ruler and tailor's chalk, measure and mark vertical lines 1 cm apart acr
 
 If you do not have a method to mark the fabric available, you can fold the piece in half and see what icon marks the middle. You can then sew along that icon line. To do the other two lines you can fold each half created by the first line and find the icon marking the middle there and sew along them. 
 
-![Three-step sequence of marking a ruler line with chalk on owl-print fabric, then sewing along the marked line to create a finished quilted panel](images/14-marking-quilting-lines.png)
+![Quilting lines and sewn opening](redesign-images/12-material-quilting-lines.png)
 
 If incorporating electronics into your design, these quilted channels can help organize and route wires neatly through the fabric. Components can also be secured by hand using embroidery thread to the batting before sewing it down.
 
