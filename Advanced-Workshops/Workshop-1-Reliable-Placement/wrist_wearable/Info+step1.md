@@ -23,6 +23,7 @@ Materials Needed:
 
 
 
+## Step 2-Cut out batting, foam and fabric
 
 
 
