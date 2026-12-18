@@ -1,4 +1,4 @@
-[← Back to Table of Contents](README.md) | [← Previous: Closing the Opening](08-closing-the-opening.md) | [Next: Buttonhole and Button →](10-buttonhole-and-button.md)
+[← Back to Table of Contents](README.md) | [← Previous: Adding Quilting Lines](08-adding-quilting-lines.md) | [Next: Buttonhole and Button →](10-buttonhole-and-button.md)
 
 # 9. Folding and Sewing the Piece Together
 
@@ -19,4 +19,4 @@ Turn the entire pouch right-side out by pulling it through the opening.
 
 ---
 
-[← Back to Table of Contents](README.md) | [← Previous: Closing the Opening](08-closing-the-opening.md) | [Next: Buttonhole and Button →](10-buttonhole-and-button.md)
+[← Back to Table of Contents](README.md) | [← Previous: Adding Quilting Lines](08-adding-quilting-lines.md) | [Next: Buttonhole and Button →](10-buttonhole-and-button.md)
