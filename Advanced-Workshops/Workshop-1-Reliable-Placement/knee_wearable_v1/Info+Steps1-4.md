@@ -26,10 +26,12 @@ Following the framework above, we will be creating a knee wearable, that will mo
 
 ### Step 2- Cut out batting, foam, fabric and popsicle sticks 
 
-
+![Cut out](../images/screenshot17.png)
 
 ### Step 3: Iron & Attach Batting 
-
+![Cut out](../images/screenshot18.png)
  
 
 ### Step 4: Sew the fabric strips 
+
+![Fabric Strips](../images/screenshot18.png)
