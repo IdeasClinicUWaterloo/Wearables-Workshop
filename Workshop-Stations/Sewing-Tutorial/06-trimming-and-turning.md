@@ -16,7 +16,7 @@ Turn both the outer fabric and lining right-side out through the opening left al
 
 Press both pieces flat with an iron before continuing.
 
-![Fully turned pouch](images/11-turned-material.png)
+![Fully turned pouch](redesign-images/11-turned-material.png)
 
 ---
 
